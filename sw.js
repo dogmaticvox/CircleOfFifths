@@ -1,4 +1,4 @@
-const CACHE = 'c05-v2';
+const CACHE = 'c05-v3';
 
 const ASSETS = [
   './',
