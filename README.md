@@ -1,5 +1,11 @@
 # C05
 
+> **Now part of BACKLINE.** This tool also lives in BACKLINE, one app with all of
+> Garry's music tools: https://dogmaticvox.github.io/backline/tools/c05/ (moving to
+> backline.garryhall.me). This standalone app keeps working. Its page shows a
+> banner linking there, which can be closed for 14 days. To remove it, delete the
+> `backline-move` block in `index.html`.
+
 A neon, installable PWA reference for the circle of fifths — key signatures,
 relationships and scales, right on your phone.
 
